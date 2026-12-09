@@ -72,17 +72,30 @@ Fundraise Up is an online donation and fundraising platform for nonprofits that 
 
 Everything profiled for Fundraise Up is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fundraiseup/](https://apis.io/providers/fundraiseup/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (12)
 
-- [Fundraise Up Donations API](https://apis.io/apis/fundraiseup/fundraiseup-donations-api/) — One-time and recurring donations, including offline and ACH donations.
-- [Fundraise Up Donor Portal API](https://apis.io/apis/fundraiseup/fundraiseup-donor-portal-api/) — Secure access-link generation for the self-service Donor Portal.
 - [Fundraise Up Events API](https://apis.io/apis/fundraiseup/fundraiseup-events-api/) — Audit-log events across donations, recurring plans, tributes, and supporters.
 - [Fundraise Up Recurring Plans API](https://apis.io/apis/fundraiseup/fundraiseup-recurring-plans-api/) — Recurring donation plans modeling a supporter's ongoing giving.
 - [Fundraise Up Supporters API](https://apis.io/apis/fundraiseup/fundraiseup-supporters-api/) — Donor records (Fundraise Up calls donors "supporters").
+- [Fundraise Up Access links API](https://apis.io/apis/fundraiseup/fundraiseup-access-links-api/) — The Access link object represents link that grant supporter access to their Donor Portal.
+- [Fundraise Up Campaigns API](https://apis.io/apis/fundraiseup/fundraiseup-campaigns-api/) — The Campaign object represents a fundraising campaign. Every donation connects to a campaign. It includes settings such as enabled donation frequencies,…
+- [Fundraise Up Designation configurations API](https://apis.io/apis/fundraiseup/fundraiseup-designation-configurations-api/) — The Designation configuration object represents a single designation configuration.
+- [Fundraise Up Designation groups API](https://apis.io/apis/fundraiseup/fundraiseup-designation-groups-api/) — The Designation group object represents a container for related designations and other designation groups in your Fundraise Up account.
+- [Fundraise Up Designations API](https://apis.io/apis/fundraiseup/fundraiseup-designations-api/) — The Designation object represents a fund allocation for a donation, such as restricted or unrestricted giving.
+- [Fundraise Up Fundraisers API](https://apis.io/apis/fundraiseup/fundraiseup-fundraisers-api/) — The Fundraiser object represents a supporter-created fundraising page linked to a campaign. You can create Fundraisers through the API, update them, and…
+- [Fundraise Up Upgrade links API](https://apis.io/apis/fundraiseup/fundraiseup-upgrade-links-api/) — The Upgrade link object represents a one-time link that directs a supporter to a page where they can start a recurring plan based on their original one-time…
+- [Fundraise Up Donations API](https://apis.io/apis/fundraiseup/fundraiseup-donations-api/) — The Donation object represents a single donation. It can be either a one-time donation or an installment as part of a recurring plan. You can create…
+- [Fundraise Up Subaccounts API](https://apis.io/apis/fundraiseup/fundraiseup-subaccounts-api/) — The Subaccount object represents a child account of your Fundraise Up account. You can create subaccounts through the API, update them, and retrieve…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Fundraiseup Webhooks](https://apis.io/asyncapis/fundraiseup/fundraiseup-webhooks/)
 
 #### MCP servers (1)
 
@@ -94,7 +107,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Fundraiseup Agentic Access](https://apis.io/agentic-access/fundraiseup/fundraiseup-agentic-access/)
+- [Fundraise Up Agentic Access](https://apis.io/agentic-access/fundraiseup/fundraiseup-agentic-access/)
+
+#### JSON Schema (36)
+
+The data models the API reads and writes.
+
+- [AssignDesignationsRequest](https://apis.io/schemas/fundraiseup/fundraiseup-assign-designations-request/)
+- [AssignDesignationsResponse](https://apis.io/schemas/fundraiseup/fundraiseup-assign-designations-response/)
+- [BatchAssignDesignationsRequest](https://apis.io/schemas/fundraiseup/fundraiseup-batch-assign-designations-request/)
+- [BatchAssignDesignationsResponse](https://apis.io/schemas/fundraiseup/fundraiseup-batch-assign-designations-response/)
+- [BatchCreateDesignationsRequest](https://apis.io/schemas/fundraiseup/fundraiseup-batch-create-designations-request/)
+- [BatchDeleteDesignationsRequest](https://apis.io/schemas/fundraiseup/fundraiseup-batch-delete-designations-request/)
+- [BatchUnassignDesignationsRequest](https://apis.io/schemas/fundraiseup/fundraiseup-batch-unassign-designations-request/)
+- [BatchUnassignDesignationsResponse](https://apis.io/schemas/fundraiseup/fundraiseup-batch-unassign-designations-response/)
+- [BatchUpdateDesignationsRequest](https://apis.io/schemas/fundraiseup/fundraiseup-batch-update-designations-request/)
+- [CampaignDetailResponse](https://apis.io/schemas/fundraiseup/fundraiseup-campaign-detail-response/)
+- [CampaignFullResponse](https://apis.io/schemas/fundraiseup/fundraiseup-campaign-full-response/)
+- [CampaignsResponse](https://apis.io/schemas/fundraiseup/fundraiseup-campaigns-response/)
+- [CreateDesignationRequest](https://apis.io/schemas/fundraiseup/fundraiseup-create-designation-request/)
+- [CreateDonationRequest](https://apis.io/schemas/fundraiseup/fundraiseup-create-donation-request/)
+- [CreateFundraiserRequest](https://apis.io/schemas/fundraiseup/fundraiseup-create-fundraiser-request/)
+- [Designation](https://apis.io/schemas/fundraiseup/fundraiseup-designation/)
+- [DesignationConfigurationResponse](https://apis.io/schemas/fundraiseup/fundraiseup-designation-configuration-response/)
+- [DesignationConfigurationsResponse](https://apis.io/schemas/fundraiseup/fundraiseup-designation-configurations-response/)
+- [DesignationGroupResponse](https://apis.io/schemas/fundraiseup/fundraiseup-designation-group-response/)
+- [DesignationGroupsResponse](https://apis.io/schemas/fundraiseup/fundraiseup-designation-groups-response/)
+- [DonationResponse](https://apis.io/schemas/fundraiseup/fundraiseup-donation-response/)
+- [DonorAuthLinkResponse](https://apis.io/schemas/fundraiseup/fundraiseup-donor-auth-link-response/)
+- [EventsResponse](https://apis.io/schemas/fundraiseup/fundraiseup-events-response/)
+- [FundraisersResponse](https://apis.io/schemas/fundraiseup/fundraiseup-fundraisers-response/)
+- [GetDonorAuthLinkByCustomerKeyBody](https://apis.io/schemas/fundraiseup/fundraiseup-get-donor-auth-link-by-customer-key-body/)
+- …and 11 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fundraiseup Context](https://apis.io/jsonld/fundraiseup/fundraiseup-context/)
 
 #### Collections (6)
 
@@ -107,30 +157,52 @@ Postman and Open Collection request collections.
 - [Fundraise Up REST Donations Recurring Plans API](https://apis.io/collections/fundraiseup/open-fundraiseup-recurring-plans-api/)
 - [Fundraise Up REST Donations Supporters API](https://apis.io/collections/fundraiseup/open-fundraiseup-supporters-api/)
 
+#### Overlays (11)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Fundraise Up Access Links Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-access-links-api-phrasing-overlay/)
+- [Fundraise Up Campaigns Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-campaigns-api-phrasing-overlay/)
+- [Fundraise Up Designation Configurations Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-designation-configurations-api-phrasing-overlay/)
+- [Fundraise Up Designation Groups Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-designation-groups-api-phrasing-overlay/)
+- [Fundraise Up Designations Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-designations-api-phrasing-overlay/)
+- [Fundraise Up Donations Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-donations-api-phrasing-overlay/)
+- [Fundraise Up Events Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-events-api-phrasing-overlay/)
+- [Fundraise Up Fundraisers Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-fundraisers-api-phrasing-overlay/)
+- [Fundraise Up Recurring Plans Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-recurring-plans-api-phrasing-overlay/)
+- [Fundraise Up Supporters Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-supporters-api-phrasing-overlay/)
+- [Fundraise Up Upgrade Links Api Phrasing Overlay](https://apis.io/overlays/fundraiseup/fundraiseup-upgrade-links-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fundraise Up API Rules](https://apis.io/rules/fundraiseup/fundraiseup-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fundraiseup Authentication](https://apis.io/security/fundraiseup/fundraiseup-authentication/)
-- [Fundraiseup Domain Security](https://apis.io/security/fundraiseup/fundraiseup-domain-security/)
+- [Fundraise Up Authentication](https://apis.io/security/fundraiseup/fundraiseup-authentication/)
+- [Fundraise Up Domain Security](https://apis.io/security/fundraiseup/fundraiseup-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Fundraiseup Plans Pricing](https://apis.io/plans/fundraiseup/fundraiseup-plans-pricing/)
+- [Fundraise Up Plans Pricing](https://apis.io/plans/fundraiseup/fundraiseup-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Fundraiseup Rate Limits](https://apis.io/rate-limits/fundraiseup/fundraiseup-rate-limits/)
+- [Fundraise Up Rate Limits](https://apis.io/rate-limits/fundraiseup/fundraiseup-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Fundraiseup Finops](https://apis.io/finops/fundraiseup/fundraiseup-finops/)
+- [Fundraise Up Finops](https://apis.io/finops/fundraiseup/fundraiseup-finops/)
 
 ## Where to find this API
 
@@ -138,22 +210,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://fundraiseup.com)
 - [Documentation](https://fundraiseup.com/docs/)
+- [Getting started](https://fundraiseup.com/docs/onboarding)
+- [API reference](https://fundraiseup.com/llms.txt)
+- [Pricing](https://fundraiseup.com/pricing/)
+- [Support](https://fundraiseup.com/support/)
+- [Changelog](https://fundraiseup.com/docs/changelog/)
 - [Blog](https://fundraiseup.com/blog/)
+- [Security](https://fundraiseup.com/platform/security/)
+- [Terms of service](https://fundraiseup.com/terms/)
+- [Privacy policy](https://fundraiseup.com/privacy/)
+- [GitHub](https://github.com/fundraiseup)
+- [Status](https://status.fundraiseup.com/)
 
 ## API Evangelist rating
 
-**Kin Score 24.7** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 29.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 45.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 75.0 |
+| Contract quality | 57.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 45.8** — agent-ready (gated down from agent-native)
+**Agent readiness 54.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -164,12 +246,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -178,8 +260,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 10.7** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fundraiseup/](https://apis.io/providers/fundraiseup/).
 
