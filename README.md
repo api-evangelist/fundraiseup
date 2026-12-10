@@ -109,7 +109,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Fundraise Up Agentic Access](https://apis.io/agentic-access/fundraiseup/fundraiseup-agentic-access/)
 
-#### JSON Schema (36)
+#### JSON Schema (40)
 
 The data models the API reads and writes.
 
@@ -128,6 +128,7 @@ The data models the API reads and writes.
 - [CreateDesignationRequest](https://apis.io/schemas/fundraiseup/fundraiseup-create-designation-request/)
 - [CreateDonationRequest](https://apis.io/schemas/fundraiseup/fundraiseup-create-donation-request/)
 - [CreateFundraiserRequest](https://apis.io/schemas/fundraiseup/fundraiseup-create-fundraiser-request/)
+- [CreateSubaccountRequest](https://apis.io/schemas/fundraiseup/fundraiseup-create-subaccount-request/)
 - [Designation](https://apis.io/schemas/fundraiseup/fundraiseup-designation/)
 - [DesignationConfigurationResponse](https://apis.io/schemas/fundraiseup/fundraiseup-designation-configuration-response/)
 - [DesignationConfigurationsResponse](https://apis.io/schemas/fundraiseup/fundraiseup-designation-configurations-response/)
@@ -137,8 +138,7 @@ The data models the API reads and writes.
 - [DonorAuthLinkResponse](https://apis.io/schemas/fundraiseup/fundraiseup-donor-auth-link-response/)
 - [EventsResponse](https://apis.io/schemas/fundraiseup/fundraiseup-events-response/)
 - [FundraisersResponse](https://apis.io/schemas/fundraiseup/fundraiseup-fundraisers-response/)
-- [GetDonorAuthLinkByCustomerKeyBody](https://apis.io/schemas/fundraiseup/fundraiseup-get-donor-auth-link-by-customer-key-body/)
-- …and 11 more published on APIs.io
+- …and 15 more published on APIs.io
 
 #### JSON-LD (1)
 
